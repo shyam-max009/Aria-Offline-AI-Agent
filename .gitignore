@@ -1,0 +1,49 @@
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+env/
+venv/
+.venv/
+ENV/
+build/
+dist/
+*.egg-info/
+
+# Node / frontend tooling
+node_modules/
+
+# Local runtime state, encrypted stores, chats, uploads, logs & outputs
+data/
+logs/
+results/
+*.log
+*.jsonl
+*.enc
+*.key
+*.db
+*.sqlite*
+
+# Large local model weights / binaries
+*.gguf
+*.ggml
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.onnx
+models_cache/
+
+# Environment variables & secrets
+.env
+.env.*
+.env.local
+
+# IDE, OS & local slide artifacts
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.pptx
+*.docx
